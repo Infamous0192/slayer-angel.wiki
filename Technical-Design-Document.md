@@ -29,9 +29,9 @@ Berisikan informasi Completion pada suatu Stage.
 ```json
 {
   "[STAGE_CODE]": {
-    "MaxDistance": "number, jarak maksimal yang ditempuh pemain",
-    "Checkpoint": "[0-9], berupa index array pada checkpoint",
-    "EnemyKilled": "number, jumlah musuh yang dikalahkan"
+    "maxDistance": "number, jarak maksimal yang ditempuh pemain",
+    "checkpoint": "[0-9], berupa index array pada checkpoint",
+    "enemyKilled": "number, jumlah musuh yang dikalahkan"
   }
 }
 ```
@@ -47,8 +47,8 @@ Berisikan skill apa saja yang dimiliki pemain dan level dari skill tersebut.
 ```json
 {
   "[SKILL_CODE]": {
-    "IsUnlocked": "boolean",
-    "Level": "number, berisi level dari skill"
+    "isUnlocked": "boolean",
+    "level": "number, berisi level dari skill"
   }
 }
 ```
@@ -61,6 +61,35 @@ Berisikan slot skill pada karakter. Berupa array dengan panjang 4 atau maksimum 
     "SkillCode": "[SKILL_CODE]"
   }
 ]
+```
+### 3.1.5 Base Upgrade
+In Progress
+### 3.1.6 Summary
+```json
+{
+  "stage": {
+    "[STAGE_CODE]": {
+      "maxDistance": "number, jarak maksimal yang ditempuh pemain",
+      "checkpoint": "[0-9], berupa index array pada checkpoint",
+      "enemyKilled": "number, jumlah musuh yang dikalahkan"
+    }
+  },
+  "character": {
+    "[CHAR_UPGRADE_CODE]": "number, berisi level dari upgrade"
+  },
+  "skill": {
+    "[SKILL_CODE]": {
+      "isUnlocked": "boolean",
+      "level": "number, berisi level dari skill"
+    }
+  },
+  "slot": [
+    {
+      "IsUnlocked": "boolean",
+      "SkillCode": "[SKILL_CODE]"
+    }
+  ]
+}
 ```
 # 4 Technical Design
 ## 4.1 Class Diagram
