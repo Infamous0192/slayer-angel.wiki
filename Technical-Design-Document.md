@@ -42,6 +42,26 @@ Berisikan apa saja upgrade yang dimiliki oleh pemain.
   "[CHAR_UPGRADE_CODE]": "number, berisi level dari upgrade"
 }
 ```
+### 3.1.3 Skills
+Berisikan skill apa saja yang dimiliki pemain dan level dari skill tersebut.
+```json
+{
+  "[SKILL_CODE]": {
+    "IsUnlocked": "boolean",
+    "Level": "number, berisi level dari skill"
+  }
+}
+```
+### 3.1.4 Skill Slot
+Berisikan slot skill pada karakter. Berupa array dengan panjang 4 atau maksimum slot dari skill.
+```json
+[
+  {
+    "IsUnlocked": "boolean",
+    "SkillCode": "[SKILL_CODE]"
+  }
+]
+```
 # 4 Technical Design
 ## 4.1 Class Diagram
 ## 4.2 Activity Diagram
