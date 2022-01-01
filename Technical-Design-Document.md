@@ -24,35 +24,47 @@
 # 3 Technical Feature
 ## 3.1 Save Progress Data
 Progress dari pemain akan tersimpan di localStorage dan di cloud menggunakan platform firebase. Berikut adalah data pemain yang akan disimpan oleh sistem.
-### 3.1.1 Stage Completion
+### 3.1.1 Player Stats
+Berisikan stats dari player.
+```json
+{
+  "Gold": "double, jumlah gold yang dimiliki",
+  "AttackPower": "double",
+  "MaxHealth": "double",
+  "MaxMana": "double",
+  "CurrentHealth": "double",
+  "CurrentMana": "double"
+}
+```
+### 3.1.2 Stage Completion
 Berisikan informasi Completion pada suatu Stage.
 ```json
 {
   "[STAGE_CODE]": {
-    "maxDistance": "number, jarak maksimal yang ditempuh pemain",
-    "checkpoint": "[0-9], berupa index array pada checkpoint",
-    "enemyKilled": "number, jumlah musuh yang dikalahkan"
+    "MaxDistance": "number, jarak maksimal yang ditempuh pemain",
+    "Checkpoint": "[0-9], berupa index array pada checkpoint",
+    "EnemyKilled": "number, jumlah musuh yang dikalahkan"
   }
 }
 ```
-### 3.1.2 Character Upgrade
+### 3.1.3 Character Upgrade
 Berisikan apa saja upgrade yang dimiliki oleh pemain.
 ```json
 {
   "[CHAR_UPGRADE_CODE]": "number, berisi level dari upgrade"
 }
 ```
-### 3.1.3 Skills
+### 3.1.4 Skills
 Berisikan skill apa saja yang dimiliki pemain dan level dari skill tersebut.
 ```json
 {
   "[SKILL_CODE]": {
-    "isUnlocked": "boolean",
-    "level": "number, berisi level dari skill"
+    "IsUnlocked": "boolean",
+    "Level": "number, berisi level dari skill"
   }
 }
 ```
-### 3.1.4 Skill Slot
+### 3.1.5 Skill Slot
 Berisikan slot skill pada karakter. Berupa array dengan panjang 4 atau maksimum slot dari skill.
 ```json
 [
@@ -62,28 +74,36 @@ Berisikan slot skill pada karakter. Berupa array dengan panjang 4 atau maksimum 
   }
 ]
 ```
-### 3.1.5 Base Upgrade
+### 3.1.6 Base Upgrade
 In Progress
-### 3.1.6 Summary
+### 3.1.7 Summary
 ```json
 {
-  "stage": {
+  "Stats": {
+    "Gold": "double, jumlah gold yang dimiliki",
+    "AttackPower": "double",
+    "MaxHealth": "double",
+    "MaxMana": "double",
+    "CurrentHealth": "double",
+    "CurrentMana": "double"
+  },
+  "Stage": {
     "[STAGE_CODE]": {
-      "maxDistance": "number, jarak maksimal yang ditempuh pemain",
-      "checkpoint": "[0-9], berupa index array pada checkpoint",
-      "enemyKilled": "number, jumlah musuh yang dikalahkan"
+      "MaxDistance": "number, jarak maksimal yang ditempuh pemain",
+      "Checkpoint": "[0-9], berupa index array pada checkpoint",
+      "EnemyKilled": "number, jumlah musuh yang dikalahkan"
     }
   },
-  "character": {
+  "Character": {
     "[CHAR_UPGRADE_CODE]": "number, berisi level dari upgrade"
   },
-  "skill": {
+  "Skill": {
     "[SKILL_CODE]": {
-      "isUnlocked": "boolean",
-      "level": "number, berisi level dari skill"
+      "IsUnlocked": "boolean",
+      "Level": "number, berisi level dari skill"
     }
   },
-  "slot": [
+  "Slot": [
     {
       "IsUnlocked": "boolean",
       "SkillCode": "[SKILL_CODE]"
