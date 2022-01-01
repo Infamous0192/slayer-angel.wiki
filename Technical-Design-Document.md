@@ -47,7 +47,7 @@ Berisikan informasi Completion pada suatu Stage.
   }
 }
 ```
-### 3.1.3 Character Upgrade
+### 3.1.3 Equipment Upgrade
 Berisikan apa saja upgrade yang dimiliki oleh pemain.
 ```json
 {
@@ -94,7 +94,7 @@ In Progress
       "EnemyKilled": "number, jumlah musuh yang dikalahkan"
     }
   },
-  "Character": {
+  "Equipment": {
     "[CHAR_UPGRADE_CODE]": "number, berisi level dari upgrade"
   },
   "Skill": {
