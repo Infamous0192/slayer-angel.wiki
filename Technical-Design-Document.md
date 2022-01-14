@@ -39,30 +39,37 @@ Berisikan stats dari player.
 ### 3.1.2 Stage Completion
 Berisikan informasi Completion pada suatu Stage.
 ```json
-{
-  "[STAGE_CODE]": {
-    "MaxDistance": "number, jarak maksimal yang ditempuh pemain",
-    "Checkpoint": "[0-9], berupa index array pada checkpoint",
-    "EnemyKilled": "number, jumlah musuh yang dikalahkan"
+[
+  {
+    "Name": "string",
+    "SceneName": "string",
+    "Checkpoint": "Range[0, 1f]",
+    "IsUnlocked": "boolean",
+    "Distance": "double"
   }
-}
+]
 ```
 ### 3.1.3 Equipment Upgrade
 Berisikan apa saja upgrade yang dimiliki oleh pemain.
 ```json
-{
-  "[CHAR_UPGRADE_CODE]": "number, berisi level dari upgrade"
-}
+[
+  {
+    "Name": "string",
+    "Level": "string",
+    "IsUnlocked": "boolean"
+  }
+]
 ```
 ### 3.1.4 Skills
 Berisikan skill apa saja yang dimiliki pemain dan level dari skill tersebut.
 ```json
-{
-  "[SKILL_CODE]": {
-    "IsUnlocked": "boolean",
-    "Level": "number, berisi level dari skill"
+[
+  {
+    "Name": "string",
+    "Level": "string",
+    "IsUnlocked": "boolean"
   }
-}
+]
 ```
 ### 3.1.5 Skill Slot
 Berisikan slot skill pada karakter. Berupa array dengan panjang 4 atau maksimum slot dari skill.
@@ -70,7 +77,7 @@ Berisikan slot skill pada karakter. Berupa array dengan panjang 4 atau maksimum 
 [
   {
     "IsUnlocked": "boolean",
-    "SkillCode": "[SKILL_CODE]"
+    "Skill": "[SKILL_CODE]"
   }
 ]
 ```
@@ -87,26 +94,33 @@ In Progress
     "CurrentHealth": "double",
     "CurrentMana": "double"
   },
-  "Stage": {
-    "[STAGE_CODE]": {
-      "MaxDistance": "number, jarak maksimal yang ditempuh pemain",
-      "Checkpoint": "[0-9], berupa index array pada checkpoint",
-      "EnemyKilled": "number, jumlah musuh yang dikalahkan"
-    }
-  },
-  "Equipment": {
-    "[CHAR_UPGRADE_CODE]": "number, berisi level dari upgrade"
-  },
-  "Skill": {
-    "[SKILL_CODE]": {
+  "Stage": [
+    {
+      "Name": "string",
+      "SceneName": "string",
+      "Checkpoint": "Range[0, 1f]",
       "IsUnlocked": "boolean",
-      "Level": "number, berisi level dari skill"
+      "Distance": "double"
     }
-  },
+  ],
+  "Equipment": [
+    {
+      "Name": "string",
+      "Level": "string",
+      "IsUnlocked": "boolean"
+    }
+  ],
+  "Skill": [
+    {
+      "Name": "string",
+      "Level": "string",
+      "IsUnlocked": "boolean"
+    }
+  ],
   "Slot": [
     {
       "IsUnlocked": "boolean",
-      "SkillCode": "[SKILL_CODE]"
+      "Skill": "[SKILL_NAME]"
     }
   ]
 }
