@@ -1,22 +1,30 @@
-# 1 Intoduction
+# 1 Introduction
+Ini adalah sebuah game Idle 2D Endless Runner. Goal dari permainan adalah membunuh musuh sebanyak mungkin untuk mendapatkan resource untuk menjadi lebih kuat dan menyelesaikan Stage. Stage dari game ini memiliki 3 mode yaitu mode base (idle), mode runner (semi-idle) dan mode boss (action). Player dapat melakukan Upgrade pada Equipment dan Skill yang dimiliki.
 ## 1.1 Purpose & Objective
+Tujuan dari Project ini adalah sebagai tugas akhir program Studi Independen dari Agate, yaitu membuat prototype sebuah game. Konsep dan ide yang kami ambil disini berdasarkan tugas dari Agate sebelumnya pada fase Pembuatan Konsep Game.
 ## 1.2 Project Scope
 # 2 Technical Overview
+Game ini akan mengimplentasikan fitur berikut:
+* Character Upgrade dan Skill Upgrade.
+* 2D Endless Runner dengan infinite scrolling.
+* Save Progress dari Player.
+* System checkpoint berdasarkan jarak yang ditempuh oleh player dalam satu stage.
+* Battle System (Melee Combat & Skill Casting)
+* Skill Slot.
 ## 2.1 Target System Requirement
 * **Platform/OS**: Android 5
 * **RAM**: 512 MB
 ## 2.2 Tools Used
 | User | Tool | Version |
 | ---------- | ------------- | ------------- |
-| Programmer | Unity | 2018.3.3f1 |
+| Programmer | Unity | 2020.3.16f |
 | Programmer | Android SDK | Platform API 26 |
-| Programmer | Firebase Storage SDK | 8.3.0 |
-| Programmer | Firebase Analytics SDK | 8.3.0 |
 ## 2.3 Engines & Middlewares
 ## 2.4 File Format
 | Type| Format | Description |
 | ---------- | ------------- | ------------- |
 | Assets | .png | Digunakan untuk sprites dari game  |
+| Audio  | .wav | Digiunakan untuk seluruh sound dari game  |
 | Code Script| .cs | Game Script |
 ## 2.5 Technical Code
 * **Platform/OS**: Android OS
@@ -125,8 +133,3 @@ In Progress
   ]
 }
 ```
-# 4 Technical Design
-## 4.1 Class Diagram
-## 4.2 Activity Diagram
-# 5 Administrative Data
-# 6 Reusable Codes
